@@ -2,6 +2,8 @@
 
 Team Unity project for NASA SUITS FY27 (HoloLens 2). MRTK3 hand input is already set up, so you can open the project and test with simulated hands right away.
 
+Team Leads: Erica Zou and Andrew Bonilla
+
 ## Branches
 
 - `main` is the shared, working version. Never commit to it directly. Changes go in through pull requests.
